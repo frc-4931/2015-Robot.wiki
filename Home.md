@@ -9,7 +9,7 @@ From notes from the [Programming with C++ and Java on the RoboRIO](http://www.se
 * Uses ant to build robot program
 * Runs about 10 times faster than on CRIO (per [this page](http://www.selikoff.net/2014/04/25/first-roborio/))
 
-Changes to WPILib library (from [RoboRIO Q&A session notes](http://www.selikoff.net/2014/04/25/first-roborio/):
+Changes to WPILib library (from [RoboRIO Q&A session notes](http://www.selikoff.net/2014/04/25/first-roborio/)):
 * Port numbers will shift to be zero based
 * Extensions to API will use generics
 * Will try to keep backward compatibility for two years
