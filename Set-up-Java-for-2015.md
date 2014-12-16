@@ -38,13 +38,13 @@ Open a terminal and type the following commands (taken from [this page](http://w
 
 Then, use `alternatives` so that you can switch between Java versions (if need be). Start by telling `alternatives` about the latest compiler, JAR, and Java commands:
 
-    $ alternatives --install /usr/bin/javac javac /usr/java/latest/bin/javac 200000
-    $ alternatives --install /usr/bin/jar jar /usr/java/latest/bin/jar 200000
-    $ alternatives --install /usr/bin/java java /usr/java/latest/bin/java 200000
+    $ sudo alternatives --install /usr/bin/javac javac /usr/java/latest/bin/javac 200000
+    $ sudo alternatives --install /usr/bin/jar jar /usr/java/latest/bin/jar 200000
+    $ sudo alternatives --install /usr/bin/java java /usr/java/latest/bin/java 200000
 
 Then tell it about the version you downloaded (be sure to use the correct version number):
 
-    $ alternatives --install /usr/bin/java java /usr/java/jre1.8.0_25/bin/java 200000
+    $ sudo alternatives --install /usr/bin/java java /usr/java/jre1.8.0_25/bin/java 200000
 
 ### Step 3: Verify
 Verify that Java is installed properly by opening a new terminal and running the following command:
