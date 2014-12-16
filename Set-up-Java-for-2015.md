@@ -42,7 +42,7 @@ Then, use `alternatives` so that you can switch between Java versions (if need b
     $ sudo alternatives --install /usr/bin/jar jar /usr/java/latest/bin/jar 200000
     $ sudo alternatives --install /usr/bin/java java /usr/java/latest/bin/java 200000
 
-Then tell it about the version you downloaded (be sure to use the correct version number):
+Be sure to copy and use the entire lines. Then tell it about the version you downloaded (be sure to use the correct version number):
 
     $ sudo alternatives --install /usr/bin/java java /usr/java/jre1.8.0_25/bin/java 200000
 
@@ -72,7 +72,7 @@ According to the [Eclipse installation documentation](http://wiki.eclipse.org/Ec
 Simply double click the compressed archive file to extract it. The result will be a folder with a runnable version of Eclipse. Using the Finder, drag and drop this top-level folder into your "Applications" folder. (If you want to install multiple versions of Eclipse, create an "Eclipse" folder under "Applications", and move this top-level folder into the "Eclipse" folder.)
 
 #### On Linux (Fedora 20/21)
-The latest Eclipse Luna can be installed with the package manager. Open a new terminal and run the following:
+The latest Eclipse Luna can be installed with the package manager. First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to install the release package (so Fedora knows where to find Eclipse). Then, open a new terminal and run the following:
 
     $ sudo yum install eclipse-luna
 
