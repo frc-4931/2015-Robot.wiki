@@ -110,10 +110,10 @@ The "official" repository is often referred to as the _**upstream**_ repository,
 
 To set this up:
 
-### Fork the repository
+### Step 1: Fork the repository
 Go to [https://github.com/frc-4931/2015-Robot]() and be sure you're logged in. Click on the "Fork" button (near the upper right corner), and if/when prompted choose your username. GitHub will then copy the upstream repository and put the copy (called a "fork") into your account, and this is where you will share your changes. At this point, it also is a complete copy of the team's official "upstream" repository.
 
-### Get a local copy of your fork
+### Step 2: Get a local copy of your fork
 You want to get a copy of your fork and put it onto your local machine. Git calls this process "cloning", and it's actually pretty simple. First, go to your fork (e.g., `https://github.com/yourusername/2015-Robot`) and copy the "clone URL" on the right side of that page. Then go to your command line and type each one of these commands (one-by-one):
 
     $ cd <the/path/where/you/want/to/develop>
@@ -121,7 +121,7 @@ You want to get a copy of your fork and put it onto your local machine. Git call
 
 This downloads all of the files in your fork, so this may take a few minutes depending upon your connection speed.
 
-### Tell your local clone about upstream
+### Step 3: Tell your local clone about upstream
 Each local Git repository can talk to multiple _**remote**_ repositories, and when you clone your repository it implicitly knows where the clone came from, and it calls this the "origin". We also want to tell Git about our shared "upstream" repository so that we can easily get the latest code. Run each of these one-by-one, exactly as they are written:
 
      $ cd frc4931-2015-Robot
@@ -189,7 +189,7 @@ It will be easier if all developers use the same preferences. In Eclipse:
 1. Eclipse may suggest that you restart Eclipse. Agree to do this.
 
 ## Differences from 2014
-There are several major differences from last year. Many are outlined in the very nice [FRC 2168 RoboRIO Beta Test Site](http://khengineering.github.io/RoboRio/Hello-World/). Some bigger differences:
+There are several major differences between the RoboRIO and cRIO, especially for the programming team. Many are outlined in the very nice [FRC 2168 RoboRIO Beta Test Site](http://khengineering.github.io/RoboRio/Hello-World/). Some bigger differences:
 
 1. We no longer have to use special IP addresses for our development machines. Instead, the RoboRIO should be detectable as long as it's on the same WiFi network as the development machines. So we'll still have a special robot WiFi network, but that's it.
 1. We can supposedly connect a development computer or drive station to the RoboRIO using a USB cable, a network cable, or via WiFi. Everything *should* work the same way.
