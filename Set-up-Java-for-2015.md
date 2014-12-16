@@ -59,20 +59,20 @@ which should output something like:
 
 ## Install Eclipse Luna
 
-### Step 1: Download
-In a browser, go to [http://www.eclipse.org/downloads/?]() and download the "Eclipse IDE for Java Developers" for your platform. If you're given an option, pick the 64-bit version.
+### On both Windows and OS X
 
-### Step 2: Extract
-The Eclipse download will be a compressed archive, so this has to be extracted/decompressed. 
+In a browser, go to http://www.eclipse.org/downloads/? and download the "Eclipse IDE for Java Developers" for your platform. If you're given an option, pick the 64-bit version. The Eclipse download will be a compressed archive, so this has to be extracted/decompressed.
 
-#### On Windows
+#### On Windows only
 According to the [Eclipse installation documentation](http://wiki.eclipse.org/Eclipse/Installation), there is a known problem with the built-in decompression utility on all current versions of Windows. They recommend using a more robust decompression utility such as the open source [7zip](http://www.7-zip.org/) when decompressing an Eclipse download. Some people report success when initially decompressing Eclipse into a root directory (e.g. `c:\`) and then moving it to a more appropriate home (e.g. `c:\Program Files\Eclipse`).
 
-#### On OS X
+#### On OS X only
 Simply double click the compressed archive file to extract it. The result will be a folder with a runnable version of Eclipse. Using the Finder, drag and drop this top-level folder into your "Applications" folder. (If you want to install multiple versions of Eclipse, create an "Eclipse" folder under "Applications", and move this top-level folder into the "Eclipse" folder.)
 
-#### On Linux (Fedora 20/21)
-The latest Eclipse Luna can be installed with the package manager. First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to download the release package, and go to your downloads area and double-click on it. This will install into Fedora the information about where Eclipse Luna can be found. Then, you can open a new terminal and run the following:
+## On Linux (Fedora 20/21)
+The latest Eclipse Luna can be installed with the package manager rather than downloading. The benefit is that you will get automatic updates with this approach.
+
+First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to download the release package file into your downloads area. Go to your downloads area and double-click on it. This will install into Fedora the information about where Eclipse Luna can be found. Then, you can open a new terminal and run the following:
 
     $ sudo yum install eclipse-luna
 
