@@ -72,9 +72,11 @@ According to the [Eclipse installation documentation](http://wiki.eclipse.org/Ec
 Simply double click the compressed archive file to extract it. The result will be a folder with a runnable version of Eclipse. Using the Finder, drag and drop this top-level folder into your "Applications" folder. (If you want to install multiple versions of Eclipse, create an "Eclipse" folder under "Applications", and move this top-level folder into the "Eclipse" folder.)
 
 #### On Linux (Fedora 20/21)
-The latest Eclipse Luna can be installed with the package manager. First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to install the release package (so Fedora knows where to find Eclipse). Then, open a new terminal and run the following:
+The latest Eclipse Luna can be installed with the package manager. First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to download the release package, and go to your downloads area and double-click on it. This will install into Fedora the information about where Eclipse Luna can be found. Then, you can open a new terminal and run the following:
 
     $ sudo yum install eclipse-luna
+
+The Eclipse Luna app icon should then be in your applications area.
 
 ## Install Apache Ant
 The FRC development tools use [Apache Ant](http://ant.apache.org), which is sort of an old-school build tool. First, check whether you already have it installed by opening a new terminal and typing:
