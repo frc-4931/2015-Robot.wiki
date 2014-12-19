@@ -155,6 +155,9 @@ Then:
   1. Click the "`Finish`" button in the "Import" dialog to finish the import. You should see those projects in the "Package Explorer" tab of your workspace.
 
 ## Install the FRC Eclipse plugins
+
+**NOTE: The official FRC Eclipse plugins have NOT yet been released. These instructions cover the plugins for 2014, and will not work with Java 8. So at this time, please skip this section and proceed to [loading team preferences](#step-3-load-the-team-preferences).**
+
 FIRST has developed some Eclipse plugins that extend the functionality of Eclipse with FRC-specific capabilities. For example, you can create a new robot project using several different templates, and it will even build and install the WPILib and Spot libraries based upon your operating system. 
 
 (Last year we actually included these files inside our Git repository. That made it easy for our team, since each developer got those files when they cloned the Git repository, but it really was a hack. In the software industry, it's really bad practice to put binary, executable, or JAR files inside a source code repository.)
