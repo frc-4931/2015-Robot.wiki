@@ -156,7 +156,7 @@ Then:
 
 ## Install the FRC Eclipse plugins
 
-**NOTE: The official FRC Eclipse plugins have NOT yet been released. These instructions cover the plugins for 2014, and will not work with Java 8. So at this time, please skip this section and proceed to [loading team preferences](#step-3-load-the-team-preferences).**
+**NOTE: The official FRC Eclipse plugins have NOT yet been released. These instructions cover the plugins for 2014, and will not work with Java 8. So at this time, please _skip this section_ and proceed to [loading team preferences](#step-3-load-the-team-preferences).**
 
 FIRST has developed some Eclipse plugins that extend the functionality of Eclipse with FRC-specific capabilities. For example, you can create a new robot project using several different templates, and it will even build and install the WPILib and Spot libraries based upon your operating system. 
 
