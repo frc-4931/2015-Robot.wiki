@@ -166,7 +166,7 @@ Then:
 
 ## Install the FRC Eclipse plugins
 
-**NOTE: The official FRC Eclipse plugins have NOT yet been released. These instructions cover the plugins for 2014, and will not work with Java 8. So at this time, please _skip this section_ and proceed to [loading team preferences](#step-3-load-the-team-preferences).**
+**Note: The official FRC Eclipse plugins for 2015 are available [here](http://first.wpi.edu/FRC/roborio/zipfile/). They are encrypted, but please download them before kickoff so that you're ready to decrypt and install. The first few steps of this section are anticipated. So at this time, please _skip this section_ and proceed to [loading team preferences](#step-3-load-the-team-preferences).**
 
 FIRST has developed some Eclipse plugins that extend the functionality of Eclipse with FRC-specific capabilities. For example, you can create a new robot project using several different templates, and it will even build and install the WPILib and Spot libraries based upon your operating system. 
 
@@ -175,14 +175,17 @@ FIRST has developed some Eclipse plugins that extend the functionality of Eclips
 ### Step 1: Install
 In Eclipse:
 
+1. Download the "CPPandJava.zip" archive file from [FIRST](http://first.wpi.edu/FRC/roborio/zipfile/).
+1. Double-click the file and type in the password to decrypt the archive. There should extract a single unencrypted archive file.
 1. Go to "Help->Install New Software" and in the "Install" dialog box look for and click on the "Add" button in the upper right corner. This will open an "Add Repository" dialog.
-1. In this "Add Repository" dialog, enter "FRC WPILib Eclipse Plugin" in the Name field and "http://first.wpi.edu/FRC/java/eclipse/update/" in the Location field, then press the "Okay" button. The dialog will close, and you should see "FRC Java Development Tools" in the "Install" dialog. Make sure that the checkbox next to "FRC Java Development Tools" is checked.
+1. In this "Add Repository" dialog, enter "FRC Tools for 2015" in the Name field and click the "Archive" button and select the ZIP file extracted from the decrypted "CPPandJava.zip" file in Step 2.
+1. Press the "Okay" button. The dialog will close, and you should see "FRC Java Development Tools" in the "Install" dialog. Make sure that the checkbox next to "FRC Java Development Tools" is checked.
 1. Press the "Finish" button in the "Install" dialog box.
 1. If you are presented with a license, accept it and continue.
 1. Eclipse will suggest that you restart Eclipse. Agree to do this.
 
 ### Step 2: Set up
-The next step is that the FRC Development Tools has to build the appropriate libraries for your operating system. The easiest way to do this is to create a new robot project, which we can then delete. When Eclipse restarts:
+??? The next step is that the FRC Development Tools has to build the appropriate libraries for your operating system. The easiest way to do this is to create a new robot project, which we can then delete. When Eclipse restarts:
 
 1. Go to Eclipse preferences, and select "FRC JavaDev" in the tree. Enter "4931" for the team number, and press "Okay".
 1. Go to "File->New" and pick "Project...". A "New Project" wizard should appear.
