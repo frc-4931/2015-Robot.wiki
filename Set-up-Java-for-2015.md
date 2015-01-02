@@ -1,5 +1,15 @@
 This page outlines the process for setting up a Java development environment for the 2015 FRC season.
 
+* [Terminal](#terminal)
+* [Install Git](#install-git)
+* [Install JDK 8](#install-jdk-8)
+* [Install Eclipse Luna](#install-eclipse-luna)
+* [Install Apache Ant](#install-apache-ant)
+* [Setup Git and GitHub](#setup-git-and-github)
+* [Setup Eclipse](#setup-eclipse)
+* [Install FRC Eclipse plugins](#install-the-frc-eclipse-plugins)
+* [Differences from 2014](#differences-from-2014)
+
 ## Terminal
 Many software developers *heavily* use the command line or "terminal", especially when using Git. This may seem difficult at first, but there are quite a few advantages:
 
@@ -69,7 +79,7 @@ According to the [Eclipse installation documentation](http://wiki.eclipse.org/Ec
 #### On OS X only
 Simply double click the compressed archive file to extract it. The result will be a folder with a runnable version of Eclipse. Using the Finder, drag and drop this top-level folder into your "Applications" folder. (If you want to install multiple versions of Eclipse, create an "Eclipse" folder under "Applications", and move this top-level folder into the "Eclipse" folder.)
 
-## On Linux (Fedora 20/21)
+### On Linux (Fedora 20/21)
 The latest Eclipse Luna can be installed with the package manager rather than downloading. The benefit is that you will get automatic updates with this approach.
 
 First, click on [this link](http://copr-be.cloud.fedoraproject.org/results/mbooth/eclipse-luna/fedora-20-x86_64/eclipse-luna-1.0-12.fc21/eclipse-luna-release-1.0-12.fc20.noarch.rpm) to download the release package file into your downloads area. Go to your downloads area and double-click on it. This will install into Fedora the information about where Eclipse Luna can be found. Then, you can open a new terminal and run the following:
