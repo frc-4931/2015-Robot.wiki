@@ -165,9 +165,6 @@ Then:
   1. Click the "`Finish`" button in the "Import" dialog to finish the import. You should see those projects in the "Package Explorer" tab of your workspace.
 
 ## Install the FRC Eclipse plugins
-
-**Note: The official FRC Eclipse plugins for 2015 are available [here](http://first.wpi.edu/FRC/roborio/zipfile/). They are encrypted, but please download them before kickoff so that you're ready to decrypt and install.**
-
 FIRST has developed some Eclipse plugins that extend the functionality of Eclipse with FRC-specific capabilities. For example, you can create a new robot project using several different templates, and it will even build and install the WPILib and Spot libraries based upon your operating system. 
 
 (Last year we actually included these files inside our Git repository. That made it easy for our team, since each developer got those files when they cloned the Git repository, but it really was a hack. In the software industry, it's really bad practice to put binary, executable, or JAR files inside a source code repository.)
