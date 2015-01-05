@@ -174,7 +174,7 @@ FIRST has developed some Eclipse plugins that extend the functionality of Eclips
 
 ### Step 1: Download and decrypt
 1. Download the "CPPandJava.zip" archive file from [FIRST](http://first.wpi.edu/FRC/roborio/zipfile/).
-1. **(Skip until kickoff)** Double-click the file and type in the password ("R3C3CL3RU$H2015") to decrypt the archive. There should extract a single unencrypted archive file.
+1. Double-click the file and type in the password ("R3C3CL3RU$H2015") to decrypt the archive. There should extract a single unencrypted archive file.
 
 ### Step 2: Install
 Once the archive is decrypted, open Eclipse and do the following:
